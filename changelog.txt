@@ -1,4 +1,12 @@
 *** New Version ***
+v3.0.0.4
+
+Fixed:
+- Works with new JW Library (backward compatible)
+- KH Switcher (Zoom) auto reconnects
+
+---
+
 v3.0.0.2
 
 Fixed:
