@@ -146,7 +146,7 @@ namespace JW_Library_Focuser
 
                         if (IsTargetMonitor(windowMonitor))
                         {
-                            LibHelperNativeMethods.ShowWindow(mainWindow, LibHelperNativeMethods.SW_MINIMIZE);
+                            LibHelperNativeMethods.ShowWindow(mainWindow, LibHelperNativeMethods.SW_SHOWMINNOACTIVE);
 
                             string monitorName = GetMonitorDeviceName(windowMonitor);
                             if (log.IsInfoEnabled) log.Info($"{processName} window on monitor '{monitorName}' minimized.");
@@ -177,7 +177,7 @@ namespace JW_Library_Focuser
         }
 
         // Helper method to check if a monitor is the target monitor
-        private static bool IsTargetMonitor(IntPtr hMonitor)
+        internal static bool IsTargetMonitor(IntPtr hMonitor)
         {
             if (TargetMonitorDevice == "PRIMARY")
             {

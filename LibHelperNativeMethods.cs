@@ -8,6 +8,7 @@ namespace JW_Library_Focuser
     {
         internal const int SW_MAXIMIZE = 3;
         internal const int SW_MINIMIZE = 6;
+        internal const int SW_SHOWMINNOACTIVE = 7;
         internal const int SW_RESTORE = 9;
 
         public const int MONITOR_DEFAULTTONEAREST = 2;
