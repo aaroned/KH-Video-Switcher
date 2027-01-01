@@ -86,7 +86,7 @@ namespace JW_Library_Focuser
                     return false;
                 }
 
-                LibHelperNativeMethods.ShowWindow(mainWindow, LibHelperNativeMethods.SW_MINIMIZE);
+                LibHelperNativeMethods.ShowWindow(mainWindow, LibHelperNativeMethods.SW_SHOWMINNOACTIVE);
                 if (log.IsInfoEnabled) log.Info($"{processName} window minimized.");
                 return true;
             }
